@@ -26,6 +26,7 @@ Table of contents
   - [Volume Information](https://github.com/sayems/docker.resources/wiki/Getting-Started-with-Docker#volume-information)
   - [Exposing Ports](https://github.com/sayems/docker.resources/wiki/Getting-Started-with-Docker#exposing-ports)
   - [Security Considerations](https://github.com/sayems/docker.resources/wiki/Getting-Started-with-Docker#security-considerations)
+- **Docker Compose**
 - **Setup CI/CD pipeline with Docker**
   - [Setup Docker Container with Jenkins](https://github.com/sayems/docker.resources/wiki/Setup-Docker-Container-with-Jenkins)
   - [Setup Docker Container with Travis CI](https://github.com/sayems/docker.resources/wiki/Setup-Docker-Container-with-Travis-CI)
@@ -35,6 +36,10 @@ Table of contents
 - **Running Docker on AWS with Terraform**
 - **Running Docker on AWS EC2**
 - **Deploying AWS Elastic Beanstalk applications with Terraform**
+- **[Docker Example Project](https://github.com/sayems/docker.resources/tree/master/projects)**
+  - [Simple Node.js app](https://github.com/sayems/docker.resources/tree/master/projects/demo)
+  - [Node.js App with Express.js]()
+  - [React App with Express.js](https://github.com/sayems/docker.resources/tree/master/projects/frontend)
 
 [top](#table-of-contents)
 &nbsp;
