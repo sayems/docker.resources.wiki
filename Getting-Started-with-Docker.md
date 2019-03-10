@@ -1,10 +1,6 @@
 ## Table of contents
-01. **[Prerequisites](#prerequisites)**
-02. **[Installation](#installation)**
-	- [Linux](#linux)
-	- [macOS](https://github.com/sayems/docker.resources/wiki/Docker-for-Mac)	
-02. **[Containers](#containers)**
-03. **[Lifecycle](#lifecycle)**
+01. **[Containers](#containers)**
+02. **[Lifecycle](#lifecycle)**
 03. **[Starting and Stopping](#starting-and-stopping)**
 04. **[Information on Docker Containers, Processes and Performance](#information-on-docker-containers-processes-and-performance)**
 05. **[Import / Export (Backup / Restore)](#import--export-backup--restore)**
