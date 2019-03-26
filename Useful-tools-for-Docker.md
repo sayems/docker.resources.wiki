@@ -1,6 +1,6 @@
 Table of contents
 --
-- [Useful tools for Docker](#useful-tools-for-docker)
+- [Inspect Docker Containers With JQ](#inspect-docker-containers-with-jq)
 
 
 &nbsp;
