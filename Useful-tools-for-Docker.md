@@ -6,10 +6,9 @@ Table of contents
 &nbsp;
 
 
-Useful tools for Docker
+[Inspect Docker Containers With JQ](https://stedolan.github.io/jq/)
 --
 
-##### [Inspect Docker Containers With JQ](https://stedolan.github.io/jq/)
 ```
 brew install jq
 ```
